@@ -17,6 +17,7 @@ Funciones AWS Lambda del backend de Stay, escritas en Node.js 20 con Sequelize y
 | Año | 2026 |
 | Repositorios del trabajo | [C46-stay-front](https://github.com/cardel-trabajos-de-grado/C46-stay-front) (aplicación móvil) y [C46-stay-serverless-app](https://github.com/cardel-trabajos-de-grado/C46-stay-serverless-app) (backend en AWS Lambda) |
 | Repositorio original | [Memento-Coding/stay-serverless-app](https://github.com/Memento-Coding/stay-serverless-app) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C46-stay-web/ |
 
 ## De qué trata
 
